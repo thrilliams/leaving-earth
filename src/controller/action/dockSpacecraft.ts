@@ -3,7 +3,7 @@ import type { AgencyID, DockSpacecraftActionChoice, Model } from "../../model";
 import { getChoice } from "../choice";
 import { getNextID } from "../id";
 import type { Logger } from "../logging";
-import type { Coroutine } from "../coroutine";
+import type { Coroutine } from "../types";
 import { drawOutcome } from "../outcome";
 import {
 	checkForScientistSampleCompletion,

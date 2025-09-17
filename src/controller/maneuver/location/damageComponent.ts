@@ -3,7 +3,7 @@ import type { AgencyID, Model, SpacecraftID } from "../../../model";
 import { getChoice } from "../../choice";
 import type { Logger } from "../../logging";
 import { getD8 } from "../../rng/number";
-import type { Coroutine } from "../../coroutine";
+import type { Coroutine } from "../../types";
 
 export function* encounterDamageComponent(
 	model: Model,

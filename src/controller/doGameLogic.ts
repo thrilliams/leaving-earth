@@ -12,9 +12,9 @@ import {
 	resolveStartOfYear,
 	getAndAnnounceTurnOrder,
 } from "./timing/startOfYear";
-import type { Coroutine } from "./coroutine";
+import type { Coroutine } from "./types";
 
-export function* runGame(
+export function* doGameLogic(
 	model: Model,
 	logger: Logger,
 	turnOrder?: AgencyID[]

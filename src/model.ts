@@ -79,3 +79,6 @@ export * from "./model/choice/choiceTypes/actionTypes/RepairComponentActionChoic
 export * from "./model/choice/choiceTypes/actionTypes/ResearchAdvancementActionChoice";
 export * from "./model/choice/choiceTypes/actionTypes/SeparateSpacecraftActionChoice";
 export * from "./model/choice/choiceTypes/actionTypes/SurveyLocationActionChoice";
+
+// technical
+export type { Draft, Immutable } from "immer";

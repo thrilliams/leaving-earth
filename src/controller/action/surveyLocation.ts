@@ -2,7 +2,7 @@ import { getLocation } from "../../model/getters";
 import type { AgencyID, Model, SurveyLocationActionChoice } from "../../model";
 import { getChoice } from "../choice";
 import type { Logger } from "../logging";
-import type { Coroutine } from "../coroutine";
+import type { Coroutine } from "../types";
 import { revealLocation } from "../location";
 import { drawOutcome } from "../outcome";
 

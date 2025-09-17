@@ -5,7 +5,7 @@ import {
 } from "../../model/getters";
 import type { AgencyID, ManeuverID, Model, SpacecraftID } from "../../model";
 import type { Logger } from "../logging";
-import type { Coroutine } from "../coroutine";
+import type { Coroutine } from "../types";
 import { getChoice } from "../choice";
 import { drawOutcome } from "../outcome";
 import { destroySpacecraft } from "../spacecraft";

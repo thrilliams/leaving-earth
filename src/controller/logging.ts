@@ -24,6 +24,12 @@ export type LogObjectContext =
 	| ["maneuver", ManeuverID, number]
 	| ["mission", MissionID];
 
+export interface LogObject {
+	stateID: string;
+	stringParts: string[];
+	context: LogObjectContext[];
+}
+
 export type Logger = (
 	type: "before" | "after"
 ) => (

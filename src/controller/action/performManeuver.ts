@@ -1,6 +1,6 @@
 import type { Model, AgencyID, PerformManeuverActionChoice } from "../../model";
 import type { Logger } from "../logging";
-import type { Coroutine } from "../coroutine";
+import type { Coroutine } from "../types";
 import { resolveManeuver } from "../maneuver/resolve";
 
 export function* performManeuver(

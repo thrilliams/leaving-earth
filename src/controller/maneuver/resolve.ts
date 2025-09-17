@@ -19,7 +19,7 @@ import { destroyComponent } from "../component";
 import type { Logger } from "../logging";
 import { drawOutcome } from "../outcome";
 import { destroySpacecraft } from "../spacecraft";
-import type { Coroutine } from "../coroutine";
+import type { Coroutine } from "../types";
 import { resolveManeuverHazards } from "./hazards";
 
 export function* resolveManeuver(

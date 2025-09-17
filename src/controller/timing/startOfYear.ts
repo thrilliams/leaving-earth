@@ -1,5 +1,5 @@
 import type { Logger } from "../logging";
-import type { Coroutine } from "../coroutine";
+import type { Coroutine } from "../types";
 import {
 	doesAgencyHaveAdvancement,
 	doesSpacecraftHaveAstronaut,

@@ -21,7 +21,7 @@ import { resolveManeuverHazards } from "../maneuver/hazards";
 import { resolveLocation } from "../maneuver/location";
 import { drawOutcome } from "../outcome";
 import { consumeSupplies } from "../spacecraft";
-import type { Coroutine } from "../coroutine";
+import type { Coroutine } from "../types";
 
 function* resolveLifeSupport(
 	model: Model,

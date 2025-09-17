@@ -6,7 +6,7 @@ import type {
 } from "../../model";
 import { getChoice } from "../choice";
 import type { Logger } from "../logging";
-import type { Coroutine } from "../coroutine";
+import type { Coroutine } from "../types";
 import { getNextID } from "../id";
 import { drawOutcome } from "../outcome";
 import { deleteSpacecraft } from "../spacecraft";

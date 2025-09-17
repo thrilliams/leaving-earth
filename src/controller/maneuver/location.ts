@@ -7,7 +7,7 @@ import {
 } from "../../model/getters";
 import type { AgencyID, LocationID, Model, SpacecraftID } from "../../model";
 import type { Logger } from "../logging";
-import type { Coroutine } from "../coroutine";
+import type { Coroutine } from "../types";
 import { getChoice } from "../choice";
 import { destroyComponent } from "../component";
 import { revealLocation } from "../location";

@@ -1,7 +1,7 @@
 import type { AgencyID, EndTurnActionChoice, Model } from "../../model";
 import { getChoice } from "../choice";
 import type { Logger } from "../logging";
-import type { Coroutine } from "../coroutine";
+import type { Coroutine } from "../types";
 import { assembleSpacecraft } from "./assembleSpacecraft";
 import { buyComponent } from "./buyComponent";
 import { collectSample } from "./collectSample";

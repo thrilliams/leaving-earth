@@ -16,7 +16,7 @@ import {
 	type DecisionType,
 	type Model,
 } from "../model";
-import type { Coroutine } from "./coroutine";
+import type { Coroutine } from "./types";
 
 export type ChoiceValidator<T extends DecisionType> = (
 	model: Model,
