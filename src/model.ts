@@ -1,95 +1,81 @@
-// the game
-export type { Game } from "./game";
+// model
+export * from "./model/Model";
 
-// model things
-export type * from "./state/model/Model";
+export * from "./model/Agency";
+export * from "./model/ExpansionID";
+export * from "./model/GenericID";
+export * from "./model/Spacecraft";
 
-export type * from "./state/model/location/Location";
-export type * from "./state/model/location/locationHazard/LocationHazard";
-export type * from "./state/model/location/locationHazard/LocationHazardFlavor";
-export type * from "./state/model/location/maneuver/Maneuver";
-export type * from "./state/model/location/maneuver/ManeuverHazard";
+export * from "./model/advancement/Advancement";
+export * from "./model/advancement/AdvancementDefinition";
+export * from "./model/advancement/Outcome";
 
-export type * from "./state/model/advancement/Advancement";
-export type * from "./state/model/advancement/AdvancementDefinition";
-export type * from "./state/model/advancement/Outcome";
+export * from "./model/component/Component";
+export * from "./model/component/ComponentDefinition";
+export * from "./model/component/componentDefinition/AdvancementComponentDefinition";
+export * from "./model/component/componentDefinition/AstronautComponentDefinition";
+export * from "./model/component/componentDefinition/BaseComponentDefinition";
+export * from "./model/component/componentDefinition/CapsuleComponentDefinition";
+export * from "./model/component/componentDefinition/IonThrusterComponentDefinition";
+export * from "./model/component/componentDefinition/MassComponentDefinition";
+export * from "./model/component/componentDefinition/ProbeComponentDefinition";
+export * from "./model/component/componentDefinition/PurchasableComponentDefinition";
+export * from "./model/component/componentDefinition/RocketComponentDefinition";
+export * from "./model/component/componentDefinition/SampleComponentDefinition";
+export * from "./model/component/componentDefinition/SuppliesComponentDefinition";
 
-export type * from "./state/model/component/Component";
-export type * from "./state/model/component/ComponentDefinition";
-export type * from "./state/model/component/componentDefinition/AdvancementComponentDefinition.ts";
-export type * from "./state/model/component/componentDefinition/AstronautComponentDefinition.ts";
-export type * from "./state/model/component/componentDefinition/BaseComponentDefinition.ts";
-export type * from "./state/model/component/componentDefinition/CapsuleComponentDefinition.ts";
-export type * from "./state/model/component/componentDefinition/IonThrusterComponentDefinition.ts";
-export type * from "./state/model/component/componentDefinition/MassComponentDefinition.ts";
-export type * from "./state/model/component/componentDefinition/ProbeComponentDefinition.ts";
-export type * from "./state/model/component/componentDefinition/PurchasableComponentDefinition.ts";
-export type * from "./state/model/component/componentDefinition/RocketComponentDefinition.ts";
-export type * from "./state/model/component/componentDefinition/SampleComponentDefinition.ts";
-export type * from "./state/model/component/componentDefinition/SuppliesComponentDefinition.ts";
+export * from "./model/location/Location";
+export * from "./model/location/locationHazard/LocationHazard";
+export * from "./model/location/locationHazard/LocationHazardFlavor";
+export * from "./model/location/maneuver/Maneuver";
+export * from "./model/location/maneuver/ManeuverHazard";
 
-export type * from "./state/model/mission/Mission";
+export * from "./model/mission/Mission";
 
-export type * from "./state/model/Agency";
-export type * from "./state/model/Spacecraft";
+// decisions
+export * from "./model/decision/Decision";
 
-// decision things
-export type * from "./state/decision/Decision";
+export * from "./model/decision/decisionTypes/AssignAstronautsDecision";
+export * from "./model/decision/decisionTypes/CooperateDecision";
+export * from "./model/decision/decisionTypes/DamageComponentDecision";
+export * from "./model/decision/decisionTypes/DiscardOutcomeDecision";
+export * from "./model/decision/decisionTypes/EncounterLandingDecision";
+export * from "./model/decision/decisionTypes/FireRocketDecision";
+export * from "./model/decision/decisionTypes/LifeSupportDecision";
+export * from "./model/decision/decisionTypes/RevealLocationDecision";
+export * from "./model/decision/decisionTypes/TakeActionDecision";
+export * from "./model/decision/decisionTypes/TurnInAlienSampleDecision";
+export * from "./model/decision/decisionTypes/TurnInValuableSampleDecision";
 
-export type * from "./state/decision/decisionTypes/AssignAstronautsDecision.ts";
-export type * from "./state/decision/decisionTypes/ContinueManeuverDecision.ts";
-export type * from "./state/decision/decisionTypes/CooperateDecision.ts";
-export type * from "./state/decision/decisionTypes/DamageComponentDecision.ts";
-export type * from "./state/decision/decisionTypes/DiscardOutcomeDecision.ts";
-export type * from "./state/decision/decisionTypes/EncounterLandingDecision.ts";
-export type * from "./state/decision/decisionTypes/LifeSupportDecision.ts";
-export type * from "./state/decision/decisionTypes/RevealLocationDecision.ts";
-export type * from "./state/decision/decisionTypes/TakeActionDecision.ts";
-export type * from "./state/decision/decisionTypes/TurnInAlienSampleDecision.ts";
-export type * from "./state/decision/decisionTypes/TurnInValuableSampleDecision.ts";
+export * from "./model/decision/resourceTransfer/CooperateInformation";
 
-export type * from "./state/decision/maneuverInformation/ManeuverInformation.ts";
-export type * from "./state/decision/resourceTransfer/CooperateInformation.ts";
-export type * from "./state/decision/resourceTransfer/ResourceTransfer.ts";
+// choices
+export * from "./model/choice/Choice";
 
-// choice things
-export type * from "./state/choice/Choice";
+export * from "./model/choice/choiceTypes/AssignAstronautsChoice";
+export * from "./model/choice/choiceTypes/CooperateChoice";
+export * from "./model/choice/choiceTypes/DamageComponentChoice";
+export * from "./model/choice/choiceTypes/DiscardOutcomeChoice";
+export * from "./model/choice/choiceTypes/EncounterLandingChoice";
+export * from "./model/choice/choiceTypes/FireRocketChoice";
+export * from "./model/choice/choiceTypes/LifeSupportChoice";
+export * from "./model/choice/choiceTypes/RevealLocationChoice";
+export * from "./model/choice/choiceTypes/TakeActionChoice";
+export * from "./model/choice/choiceTypes/TurnInAlienSampleChoice";
+export * from "./model/choice/choiceTypes/TurnInValuableSampleChoice";
 
-export type * from "./state/choice/choiceTypes/AssignAstronautsChoice.ts";
-export type * from "./state/choice/choiceTypes/ContinueManeuverChoice.ts";
-export type * from "./state/choice/choiceTypes/CooperateChoice.ts";
-export type * from "./state/choice/choiceTypes/DamageComponentChoice.ts";
-export type * from "./state/choice/choiceTypes/DiscardOutcomeChoice.ts";
-export type * from "./state/choice/choiceTypes/EncounterLandingChoice.ts";
-export type * from "./state/choice/choiceTypes/LifeSupportChoice.ts";
-export type * from "./state/choice/choiceTypes/RevealLocationChoice.ts";
-export type * from "./state/choice/choiceTypes/TakeActionChoice.ts";
-export type * from "./state/choice/choiceTypes/TurnInAlienSampleChoice.ts";
-export type * from "./state/choice/choiceTypes/TurnInValuableSampleChoice.ts";
-
-export type * from "./state/choice/choiceTypes/actionTypes/ActionType.ts";
-export type * from "./state/choice/choiceTypes/actionTypes/AssembleSpacecraftActionChoice.ts";
-export type * from "./state/choice/choiceTypes/actionTypes/BuyComponentActionChoice.ts";
-export type * from "./state/choice/choiceTypes/actionTypes/CollectSampleActionChoice.ts";
-export type * from "./state/choice/choiceTypes/actionTypes/CollectSuppliesActionChoice.ts";
-export type * from "./state/choice/choiceTypes/actionTypes/CooperateActionChoice.ts";
-export type * from "./state/choice/choiceTypes/actionTypes/DisassembleSpacecraftActionChoice.ts";
-export type * from "./state/choice/choiceTypes/actionTypes/DockSpacecraftActionChoice.ts";
-export type * from "./state/choice/choiceTypes/actionTypes/EndTurnActionChoice.ts";
-export type * from "./state/choice/choiceTypes/actionTypes/HealAstronautActionChoice.ts";
-export type * from "./state/choice/choiceTypes/actionTypes/PerformManeuverActionChoice.ts";
-export type * from "./state/choice/choiceTypes/actionTypes/RepairComponentActionChoice.ts";
-export type * from "./state/choice/choiceTypes/actionTypes/ResearchAdvancementActionChoice.ts";
-export type * from "./state/choice/choiceTypes/actionTypes/SeparateSpacecraftActionChoice.ts";
-export type * from "./state/choice/choiceTypes/actionTypes/SurveyLocationActionChoice.ts";
-
-// interrupt things
-export type * from "./state/interrupt/Interrupt";
-
-export type * from "./state/interrupt/interruptTypes/EncounterReEntryInterrupt.ts";
-export type * from "./state/interrupt/interruptTypes/EndOfYearInterrupt.ts";
-export type * from "./state/interrupt/interruptTypes/LifeSupportInterrupt.ts";
-export type * from "./state/interrupt/interruptTypes/StartOfYearInterrupt.ts";
-
-// logging things
-export type * from "./state/logging/LogObjectContext";
+export * from "./model/choice/choiceTypes/actionTypes/ActionType";
+export * from "./model/choice/choiceTypes/actionTypes/AssembleSpacecraftActionChoice";
+export * from "./model/choice/choiceTypes/actionTypes/BuyComponentActionChoice";
+export * from "./model/choice/choiceTypes/actionTypes/CollectSampleActionChoice";
+export * from "./model/choice/choiceTypes/actionTypes/CollectSuppliesActionChoice";
+export * from "./model/choice/choiceTypes/actionTypes/CooperateActionChoice";
+export * from "./model/choice/choiceTypes/actionTypes/DisassembleSpacecraftActionChoice";
+export * from "./model/choice/choiceTypes/actionTypes/DockSpacecraftActionChoice";
+export * from "./model/choice/choiceTypes/actionTypes/EndTurnActionChoice";
+export * from "./model/choice/choiceTypes/actionTypes/HealAstronautActionChoice";
+export * from "./model/choice/choiceTypes/actionTypes/PerformManeuverActionChoice";
+export * from "./model/choice/choiceTypes/actionTypes/RepairComponentActionChoice";
+export * from "./model/choice/choiceTypes/actionTypes/ResearchAdvancementActionChoice";
+export * from "./model/choice/choiceTypes/actionTypes/SeparateSpacecraftActionChoice";
+export * from "./model/choice/choiceTypes/actionTypes/SurveyLocationActionChoice";

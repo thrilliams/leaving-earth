@@ -2,27 +2,22 @@
 module.exports = {
 	forbidden: [
 		{
-			name: "no-controller-in-state",
+			name: "no-controller-in-model",
 			severity: "error",
 			comment:
-				"A module in the State depends on code from the Controller. If there is code in the controller that the State needs to depend on, it should be moved or refactored.",
-			from: { path: "^src[/]state" },
+				"A module in the Model depends on code from the Controller. If there is code in the controller that the Model needs to depend on, it should be moved or refactored.",
+			from: { path: "^src[/]model" },
 			to: { path: "^src[/]controller" },
 		},
-
 		{
-			name: "no-circular",
-			severity: "warn",
+			name: "missed-getter-entrypoint",
+			severity: "error",
 			comment:
-				"This dependency is part of a circular relationship. You might want to revise your solution (i.e. use dependency inversion, make sure the modules have a single responsibility) ",
-			from: {},
-			to: {
-				circular: true,
-				viaOnly: {
-					dependencyTypesNot: ["type-only"],
-				},
-			},
+				"A module depends on a file in the getter directory. It should refer to the primary getter entrypoint instead.",
+			from: { pathNot: "^(src[/]model[/]getters|src[/]getters[.]ts$)" },
+			to: { path: "^src[/]model[/]getters[/]" },
 		},
+
 		{
 			name: "no-orphans",
 			comment:
